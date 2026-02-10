@@ -1,0 +1,6 @@
+# Copy this file to terraform.tfvars and fill in the values
+# Do NOT commit terraform.tfvars to version control
+
+postgres_password   = "your-strong-postgres-password-here"
+n8n_encryption_key  = "your-encryption-key-here"
+n8n_jwt_secret      = "your-jwt-secret-here"
